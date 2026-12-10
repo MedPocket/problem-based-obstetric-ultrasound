@@ -13,7 +13,7 @@
     "typecheck": "blume check"
   },
   "dependencies": {
-    "blume": "^2.2.7"
+    "blume": "^2.3.0"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
